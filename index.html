@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PawHeart India | Dedicated to Rescue</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="social-sidebar d-none d-md-flex">
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <nav class="navbar navbar-expand-md navbar-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <span class="logo-box"><i class="fas fa-paw"></i></span>PAWHEART
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-center">
+            <li class="nav-item">
+              <a class="nav-link px-3" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-3" href="#adopt">Adopt</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-3" href="#contact">Contact</a>
+            </li>
+            <li class="nav-item ms-lg-3">
+              <a
+                class="btn btn-warning fw-bold rounded-pill px-4"
+                href="#donate"
+                >DONATE</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="display-3 display-md-5 mb-3">
+            Small Steps, <br /><span style="color: var(--brand)"
+              >Big Changes.</span
+            >
+          </h1>
+          <p class="lead mb-4">
+            We are a dedicated group of rescuers working around the clock to
+            ensure no animal in India has to suffer alone.
+          </p>
+          <a
+            href="#donate"
+            class="btn btn-warning btn-lg rounded-pill px-md-5 px-3 fw-bold shadow"
+            >HELP A SOUL TODAY</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-5">
+      <div class="container py-5">
+        <div class="row g-5 align-items-center text-center text-lg-start">
+          <div class="col-lg-6">
+            <h2 class="display-5 fw-bold mb-4">Who We Are</h2>
+            <p class="fs-5 text-muted">
+              PawHeart India isn't just a shelter; it's a sanctuary for the
+              voiceless. We believe that every street dog and cat has a story
+              that deserves a happy ending.
+            </p>
+            <p class="text-muted">
+              Our team consists of certified vets, behavioral experts, and
+              passionate volunteers. We focus on
+              <strong>Rescue, Rehabilitation, and Rehoming</strong>. By
+              providing medical intervention at the right time, we turn victims
+              of cruelty into happy, healthy pets ready for a family.
+            </p>
+            <div class="row g-3 mt-4">
+              <div class="col-6">
+                <div class="stat-card">
+                  <span class="stat-number">5K+</span
+                  ><span class="small fw-bold">Lives Saved</span>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-card">
+                  <span class="stat-number">24/7</span
+                  ><span class="small fw-bold">Emergency Care</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <img
+              src="https://images.unsplash.com/photo-1544568100-847a948585b9?q=80&w=800"
+              class="img-fluid rounded-5 shadow"
+              alt="Rescuer with Dog"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="adopt" class="py-5 bg-light">
+      <div class="container py-5">
+        <div class="text-center mb-5">
+          <h2 class="display-5 fw-bold">Ready for a Home</h2>
+          <p class="text-muted">
+            Your future best friend is waiting for you right here.
+          </p>
+        </div>
+        <div class="adoption-grid" id="petGallery"></div>
+      </div>
+    </section>
+
+    <section id="donate" class="py-5" style="padding-bottom: 100px">
+      <div class="container">
+        <div class="upi-box">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-7 text-center text-lg-start">
+              <h2 class="fw-bold mb-3">Fuel Our Mission</h2>
+              <p class="fs-5">
+                Your kindness is the engine that keeps our ambulances running.
+                Every contribution, no matter how small, helps us provide
+                <strong
+                  >nourishing meals, life-saving surgeries, and warm
+                  beds</strong
+                >
+                for the forgotten souls of the street.
+              </p>
+              <p class="text-muted">
+                Be the reason a tail wags today. Together, we can build a world
+                where compassion knows no bounds.
+              </p>
+              <div
+                class="d-flex flex-column flex-sm-row align-items-center mt-4"
+              >
+                <div class="text-center me-sm-3 mb-3 mb-sm-0">
+                  <div class="bg-light p-2 rounded-3 border mb-2">
+                    <img
+                      src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=upi://pay?pa=pawheart@upi"
+                      alt="QR"
+                      style="max-width: 120px"
+                    />
+                  </div>
+                </div>
+                <div>
+                  <h5 class="mb-0">Scan & Support</h5>
+                  <p class="text-muted small mb-0">
+                    UPI ID: <strong>pawheart@upi</strong>
+                  </p>
+                  <span
+                    class="badge bg-success-subtle text-success border border-success-subtle"
+                    ><i class="fas fa-check-circle me-1"></i> Verified NGO
+                    Account</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div
+                class="p-4 rounded-4 text-white impact-card"
+                style="background: linear-gradient(45deg, #ff7e5f, #feb47b)"
+              >
+                <h4 class="fw-bold mb-3">Impact of ₹500</h4>
+                <p class="small">
+                  <i class="fas fa-check-circle me-2"></i> Feeds 10 street dogs
+                  for a day
+                </p>
+                <p class="small">
+                  <i class="fas fa-check-circle me-2"></i> Provides 1 basic
+                  vaccination
+                </p>
+                <p class="small mb-0">
+                  <i class="fas fa-check-circle me-2"></i> Supports wound
+                  dressing for one rescue
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-5">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5 text-center text-lg-start">
+            <h2 class="fw-bold mb-4">Get In Touch</h2>
+            <p class="text-muted mb-4">
+              Whether you want to report an animal in distress, volunteer with
+              us, or discuss a large donation, our team is ready to help.
+            </p>
+
+            <div
+              class="d-flex align-items-center mb-4 justify-content-center justify-content-lg-start"
+            >
+              <div class="icon-circle me-3">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div>
+                <h6 class="mb-0 fw-bold">Main Headquarters</h6>
+                <p class="mb-0 small text-muted">
+                  Okhla Phase III, South Delhi, 110020
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="d-flex align-items-center mb-4 justify-content-center justify-content-lg-start"
+            >
+              <div class="icon-circle me-3">
+                <i class="fas fa-phone-alt"></i>
+              </div>
+              <div>
+                <h6 class="mb-0 fw-bold">Emergency Hotline</h6>
+                <p class="mb-0 small text-muted">
+                  +91 98123 45678 (24/7 Available)
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="d-flex align-items-center mb-4 justify-content-center justify-content-lg-start"
+            >
+              <div class="icon-circle me-3">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div>
+                <h6 class="mb-0 fw-bold">Email Us</h6>
+                <p class="mb-0 small text-muted">
+                  help@pawheart.in | media@pawheart.in
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="d-flex align-items-center mb-4 justify-content-center justify-content-lg-start"
+            >
+              <div class="icon-circle me-3"><i class="fas fa-clock"></i></div>
+              <div>
+                <h6 class="mb-0 fw-bold">Visitor Hours</h6>
+                <p class="mb-0 small text-muted">
+                  Mon - Sun: 11:00 AM - 04:00 PM
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div id="contactFormContainer">
+              <form
+                action="https://formspree.io/f/YOUR_FORMSPREE_ID"
+                method="POST"
+                class="bg-light p-4 rounded-4 border contact-form shadow-sm"
+              >
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="small fw-bold mb-1">Full Name</label>
+                    <input
+                      type="text"
+                      name="name"
+                      class="form-control"
+                      placeholder="Enter your name"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="small fw-bold mb-1">Email Address</label>
+                    <input
+                      type="email"
+                      name="email"
+                      class="form-control"
+                      placeholder="Enter your email"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="small fw-bold mb-1">Phone Number</label>
+                    <input
+                      type="tel"
+                      name="phone"
+                      class="form-control"
+                      placeholder="+91 XXXXX XXXXX"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="small fw-bold mb-1">Inquiry Type</label>
+                    <select name="subject" class="form-select">
+                      <option value="General Inquiry">General Inquiry</option>
+                      <option value="Rescue Report">
+                        Report Animal in Distress
+                      </option>
+                      <option value="Volunteer">Volunteer Application</option>
+                      <option value="Sponsorship">Corporate Sponsorship</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label class="small fw-bold mb-1">Message</label>
+                    <textarea
+                      name="message"
+                      class="form-control"
+                      rows="4"
+                      placeholder="Please describe how we can assist you..."
+                      required
+                    ></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button
+                      type="submit"
+                      class="btn btn-dark w-100 py-3 rounded-pill fw-bold"
+                    >
+                      Send Message <i class="fas fa-paper-plane ms-2"></i>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-5">
+          <div class="col-12">
+            <div class="rounded-4 overflow-hidden border shadow-sm">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3504.603332402179!2d77.26555137618063!3d28.551631587741695!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce3c026040e69%3A0xc607374826b52758!2sOkhla%20Phase%20III%2C%20Okhla%20Industrial%20Estate%2C%20New%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                width="100%"
+                height="400"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              >
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="row g-4 border-bottom border-secondary pb-5">
+          <div class="col-lg-6 text-center text-lg-start">
+            <h4 class="text-white mb-3">PAWHEART INDIA</h4>
+            <p>
+              A non-profit organization dedicated to street animal welfare. We
+              operate solely on public donations and volunteer support. Join our
+              movement of kindness.
+            </p>
+          </div>
+          <div class="col-lg-3 text-center text-lg-start">
+            <h6 class="text-white fw-bold">Legal</h6>
+            <a data-bs-toggle="modal" data-bs-target="#privacyModal"
+              >Privacy Policy</a
+            ><br />
+            <a data-bs-toggle="modal" data-bs-target="#reportModal"
+              >Financial Reports</a
+            >
+          </div>
+          <div class="col-lg-3 text-center text-lg-start">
+            <h6 class="text-white fw-bold">Community</h6>
+            <p class="small mb-2">Subscribe for rescue stories:</p>
+            <div id="newsletterContainer">
+              <form
+                action="https://formspree.io/f/YOUR_FORMSPREE_ID"
+                method="POST"
+                class="input-group newsletter-form"
+              >
+                <input
+                  type="email"
+                  name="newsletter_email"
+                  class="form-control bg-dark border-secondary text-white small"
+                  placeholder="Email"
+                  required
+                />
+                <button type="submit" class="btn btn-warning">
+                  <i class="fas fa-check"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+        <div class="pt-4 text-center small">
+          <p class="mb-0">
+            &copy; 2026 PawHeart Foundation. 80G Tax Exempted Organization.
+            Proudly serving Indian Strays.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal fade" id="petModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content shadow-lg">
+          <div id="modalContent"></div>
+          <div class="p-4 pt-0">
+            <button
+              class="btn btn-warning w-100 py-3 rounded-pill fw-bold"
+              onclick="showAdoptionForm()"
+            >
+              Express Interest
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="formModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-4" id="adoptionFormContainer">
+          <h3 class="fw-bold text-center mb-4">Adoption Inquiry</h3>
+          <form
+            action="https://formspree.io/f/YOUR_FORMSPREE_ID"
+            method="POST"
+            class="adoption-form"
+          >
+            <div class="mb-3">
+              <label class="small fw-bold">Interested In</label>
+              <input
+                type="text"
+                name="pet_name"
+                id="targetPet"
+                class="form-control bg-light border-0"
+                readonly
+              />
+            </div>
+            <div class="mb-3">
+              <input
+                type="text"
+                name="adopter_name"
+                class="form-control"
+                placeholder="Full Name"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <input
+                type="tel"
+                name="phone"
+                class="form-control"
+                placeholder="Phone Number"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <input
+                type="text"
+                name="location"
+                class="form-control"
+                placeholder="Current City/Address"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <textarea
+                name="message"
+                class="form-control"
+                rows="3"
+                placeholder="Tell us about your home and previous pets..."
+                required
+              ></textarea>
+            </div>
+            <button
+              type="submit"
+              class="btn btn-dark w-100 py-3 rounded-pill fw-bold"
+            >
+              Submit Form
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="privacyModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-4">
+          <h4 class="fw-bold">Privacy Policy</h4>
+          <p class="small text-muted">
+            We respect your data. Your contact information is used only for
+            adoption vetting and donation receipts. We never sell your data to
+            3rd parties. All online donations are processed through secure,
+            bank-verified UPI gateways.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="reportModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-4">
+          <h4 class="fw-bold">Transparency 2025</h4>
+          <p class="small">
+            We believe in absolute transparency. For every ₹100 donated:
+          </p>
+          <ul class="small mb-0">
+            <li><strong>₹60</strong> - Veterinary medicines and surgeries</li>
+            <li><strong>₹25</strong> - Food and daily nutrition</li>
+            <li><strong>₹10</strong> - Rescue ambulance fuel/maintenance</li>
+            <li><strong>₹05</strong> - Awareness and admin</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
